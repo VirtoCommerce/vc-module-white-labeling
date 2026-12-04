@@ -8,7 +8,7 @@ import WhiteLabelingWidget from "./widgets/WhiteLabelingWidget.vue";
 // one white labeling setting per owner. Hidden on an owner that isn't saved yet.
 registerExternalWidget({
   id: "WhiteLabeling",
-  title: "White labeling",
+  title: "WHITE_LABELING.TITLE",
   component: markRaw(WhiteLabelingWidget),
   targetBlades: ["StoreDetails", "CustomerOrganizationDetails"],
   isVisible: (descriptor) => !!descriptor?.param,
